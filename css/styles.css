@@ -1,49 +1,80 @@
+/*CONFIGURACIÓN GENERAL */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 30px;
+}
+
 body {
     background-color: #0b1120;
     color: #ffffff;
     font-family: Arial, sans-serif;
+    line-height: 1.6;
 }
 
-header {
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+/* ENCABEZADO Y NAVEGACIÓN*/
+.header {
     background-color: #111c30;
     padding: 20px 40px;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 25px;
 }
 
-header h1 {
+.logo h1 {
     color: #00e676;
     font-size: 26px;
 }
 
-nav {
+.nav {
     display: flex;
+    align-items: center;
     gap: 25px;
 }
 
-nav a {
+.nav a {
     color: #ffffff;
-    text-decoration: none;
     font-size: 15px;
+    transition: 0.3s;
 }
 
+.nav a:hover {
+    color: #00e676;
+}
+/* CONTENIDO PRINCIPAL*/
 main {
     padding: 40px;
 }
-
+/* SECCIÓN DE INICIO */
 .inicio {
-    padding: 60px 40px;
+    padding: 70px 40px;
     background-color: #111c30;
     border-radius: 15px;
     text-align: center;
+    border: 1px solid #263750;
+}
+
+.subtitulo {
+    color: #00e676;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .inicio h2 {
@@ -53,9 +84,9 @@ main {
 
 .inicio p {
     color: #a0aec0;
-    line-height: 1.6;
+    line-height: 1.7;
 }
-
+/* TARJETAS DE TECNOLOGIAS */
 .tecnologias {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -63,7 +94,7 @@ main {
     margin-top: 35px;
 }
 
-.tecnologias article {
+.tarjeta {
     background-color: #111c30;
     padding: 30px;
     border-radius: 15px;
@@ -71,71 +102,342 @@ main {
     transition: 0.3s;
 }
 
-.tecnologias h3 {
+.tarjeta h3 {
+    color: #00e676;
     font-size: 24px;
     margin-bottom: 15px;
-    color: #00e676;
 }
 
-.tecnologias p {
+.tarjeta p {
     color: #a0aec0;
-    line-height: 1.6;
+    line-height: 1.7;
+    margin-bottom: 20px;
 }
-.tecnologias article:hover {
+
+.tarjeta a {
+    color: #00e676;
+    font-weight: bold;
+}
+
+.tarjeta:hover {
+    border-color: #00e676;
+    transform: translateY(-5px);
+}
+/* SECCIONES DE DOCUMENTACION*/
+.documentacion {
+    background-color: #111c30;
+    padding: 35px;
+    margin-top: 35px;
+    border-radius: 15px;
+    border: 1px solid #263750;
+    scroll-margin-top: 25px;
+}
+
+.documentacion-header {
+    margin-bottom: 30px;
+}
+
+.documentacion-header h2 {
+    color: #00e676;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.documentacion-header p {
+    color: #a0aec0;
+    line-height: 1.7;
+}
+/* EXPLORADOR DE DOCUMENTACION */
+.explorador {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+/* PANEL DE CATEGORIAS*/
+.categorias {
+    background-color: #0b1120;
+    border: 1px solid #263750;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.categorias h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.lista-categorias {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-categorias button {
+    background-color: #17253b;
+    color: #cbd5e1;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.lista-categorias button:hover {
+    background-color: #20334d;
+    color: #00e676;
+    border-color: #00e676;
+}
+/* Categoría seleccionada */
+.lista-categorias button.active {
+    background-color: #173c32;
+    color: #00e676;
+    border-color: #00e676;
+}
+/* PANELES DE CONTENIDO */
+.contenido-explorador {
+    display: grid;
+    grid-template-columns: minmax(200px, 0.8fr) minmax(0, 1.4fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.panel-etiquetas,
+.panel-explicacion {
+    background-color: #0b1120;
+    border: 1px solid #263750;
+    border-radius: 12px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.panel-etiquetas h3,
+.panel-explicacion h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.panel-etiquetas p,
+.panel-explicacion p {
+    color: #a0aec0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+/* LISTA DINAMICA DE ELEMENTOS*/
+
+#lista-etiquetas,
+#lista-propiedades,
+#lista-conceptos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+/* Botones que JavaScript agregará */
+#lista-etiquetas button,
+#lista-propiedades button,
+#lista-conceptos button {
+    background-color: #17253b;
+    color: #ffffff;
+    border: 1px solid #263750;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#lista-etiquetas button:hover,
+#lista-propiedades button:hover,
+#lista-conceptos button:hover {
+    color: #00e676;
+    border-color: #00e676;
+}
+/* Elemento seleccionado */
+#lista-etiquetas button.active,
+#lista-propiedades button.active,
+#lista-conceptos button.active {
+    background-color: #173c32;
+    color: #00e676;
+    border-color: #00e676;
+}
+/* PANEL DE EXPLICACIONES */
+.panel-explicacion {
+    line-height: 1.7;
+}
+
+.panel-explicacion h4 {
+    color: #00e676;
+    font-size: 16px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+.panel-explicacion pre {
+    background-color: #17253b;
+    border: 1px solid #263750;
+    border-radius: 8px;
+    padding: 18px;
+    margin-top: 12px;
+    overflow-x: auto;
+}
+
+.panel-explicacion code {
+    color: #00e676;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+/* HERRAMIENTAS */
+.herramientas-lista {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.herramientas-lista article {
+    background-color: #0b1120;
+    border: 1px solid #263750;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.herramientas-lista article:hover {
     border-color: #00e676;
     transform: translateY(-5px);
 }
 
-.documentacion {
-    background-color: #111c30;
-    padding: 35px;
-    margin-top: 25px;
-    border-radius: 15px;
-    border: 1px solid #263750;
-}
-
-.documentacion h2 {
+.herramientas-lista h3 {
     color: #00e676;
-    font-size: 26px;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
-.documentacion p {
+.herramientas-lista p {
     color: #a0aec0;
-    line-height: 1.6;
+    font-size: 14px;
+}
+/* PIE DE PAGINA*/
+.footer {
+    background-color: #111c30;
+    border-top: 1px solid #263750;
+    padding: 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer h3 {
+    color: #00e676;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #a0aec0;
+    font-size: 14px;
+}
+/* ACCESIBILIDAD*/
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #00e676;
+    outline-offset: 4px;
+}
+
+
+/* DISEÑO RESPONSIVE*/
+
+@media (max-width: 1000px) {
+
+    .explorador {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-categorias {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .herramientas-lista {
+        grid-template-columns: 1fr;
+    }
+
 }
 
 @media (max-width: 768px) {
 
-    header {
+    /* Encabezado */
+
+    .header {
         flex-direction: column;
-        gap: 20px;
         padding: 20px;
     }
 
-    nav {
+    .nav {
         flex-wrap: wrap;
         justify-content: center;
+        gap: 15px;
     }
+
+    /* Contenido */
 
     main {
         padding: 20px;
     }
 
     .inicio {
-        padding: 40px 20px;
+        padding: 45px 20px;
     }
 
     .inicio h2 {
         font-size: 28px;
     }
 
+    /* Tarjetas */
+
     .tecnologias {
+        grid-template-columns: 1fr;
+    }
+
+    /* Documentación */
+
+    .documentacion {
+        padding: 22px;
+    }
+
+    .contenido-explorador {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-categorias {
         grid-template-columns: 1fr;
     }
 
 }
 
-html {
-    scroll-behavior: smooth;
+@media (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+    .nav {
+        gap: 12px;
+    }
+
+    .nav a {
+        font-size: 13px;
+    }
+
+    .inicio h2 {
+        font-size: 24px;
+    }
+
+    .documentacion-header h2 {
+        font-size: 25px;
+    }
+
+    .panel-etiquetas,
+    .panel-explicacion {
+        padding: 16px;
+    }
+
 }

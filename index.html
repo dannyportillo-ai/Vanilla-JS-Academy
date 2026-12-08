@@ -1,167 +1,421 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vanilla JS Academy</title>
-    <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-    <header>
-        <div class="logo">
-            <h1>Vanilla JS Academy</h1>
-        </div>
 
-        <nav>
+    <meta name="description" content="Aprende HTML, CSS y JavaScript desde sus fundamentos.">
+
+    <title>Vanilla JS Academy</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="#inicio" class="logo">
+            <h1>Vanilla JS Academy</h1>
+        </a>
+
+        <nav class="nav">
             <a href="#inicio">Inicio</a>
             <a href="#html">HTML</a>
             <a href="#css">CSS</a>
             <a href="#javascript">JavaScript</a>
             <a href="#herramientas">Herramientas</a>
         </nav>
+
     </header>
 
-
     <main>
-        <section id="Inicio" class="inicio">
-            <p>
-                Tu documentacion de desarrllo web
-            </p>
+
+        <section id="inicio" class="inicio">
+
+            <p class="subtitulo">TU DOCUMENTACIÓN DE DESARROLLO WEB</p>
 
             <h2>Aprende a construir en la web.</h2>
+
             <p>
                 Explora los fundamentos del desarrollo web,
-                comprende cada concepto y aprende a programar.
+                comprende cada concepto y aprende a programar
+                paso a paso.
             </p>
 
         </section>
 
         <section class="tecnologias">
-            <article>
+
+            <article class="tarjeta">
                 <h3>HTML</h3>
-                <p>Aprende a estructurar páginas web.</p>
+                <p>
+                    Aprende a estructurar páginas web y comprende
+                    la función de cada elemento.
+                </p>
+                <a href="#html">Explorar HTML</a>
             </article>
 
-            <article>
+            <article class="tarjeta">
                 <h3>CSS</h3>
-                <p>Aprende a diseñar y dar estilo a tus paginas.</p>
+                <p>
+                    Aprende a diseñar, organizar y dar estilo
+                    a tus páginas web.
+                </p>
+                <a href="#css">Explorar CSS</a>
             </article>
 
-            <article>
+            <article class="tarjeta">
                 <h3>JavaScript</h3>
-                <p>Aprende logica y programacion web</p>
+                <p>
+                    Aprende programación, lógica y cómo crear
+                    páginas interactivas.
+                </p>
+                <a href="#javascript">Explorar JavaScript</a>
             </article>
 
         </section>
 
         <section id="html" class="documentacion">
-            <h2>Aprende HTML</h2>
-            <p>Descubre cómo se construye la estructura de una página web.</p>
-            
-            <article>
-                <h3>1. ¿Qué es HTML?</h3>
-                <p>
-                    HTML significa HyperText Markup Language
-                    (Lenguaje de Marcado de Hipertexto).
-                </p>
+
+            <header class="documentacion-header">
+
+                <p class="subtitulo">ESTRUCTURA WEB</p>
+
+                <h2>Aprende HTML</h2>
 
                 <p>
-                    Es el lenguaje que utilizamos para organizar
-                    el contenido de una página web, como títulos,
-                    párrafos, imágenes, enlaces y formularios.
-                </p>
-            </article>
-            
-            <article>
-                <h3>2. Estructura básica de un documento HTML</h3>
-
-                <p>
-                    Todo documento HTML comienza con una estructura
-                    que le indica al navegador cómo interpretar la página.
+                    Conoce los elementos HTML, su funcionamiento
+                    y cómo utilizarlos correctamente.
                 </p>
 
-                <h4>Ejemplo:</h4>
+            </header>
 
-                <pre><code>
-                    &lt;!DOCTYPE html&gt;
-                    &lt;html lang="es"&gt;
-                    &lt;head&gt;
-                        &lt;meta charset="UTF-8"&gt;
-                        &lt;title&gt;Mi primera página&lt;/title&gt;
-                    &lt;/head&gt;
-                    &lt;body&gt;
-                    
-                        &lt;h1&gt;Hola mundo&lt;/h1&gt;
-                    
-                    &lt;/body&gt;
-                    &lt;/html&gt;
-                </code></pre>
-                <h4>¿Qué significa cada elemento?</h4>
+            <div class="explorador">
 
-                <ul>
-                    <li><code>&lt;!DOCTYPE html&gt;</code>: indica que usamos HTML5.</li>
-                    <li><code>&lt;html&gt;</code>: contiene todo el documento.</li>
-                    <li><code>&lt;head&gt;</code>: contiene información y configuraciones.</li>
-                    <li><code>&lt;meta&gt;</code>: proporciona información sobre el documento.</li>
-                    <li><code>&lt;title&gt;</code>: define el título de la pestaña.</li>
-                    <li><code>&lt;body&gt;</code>: contiene el contenido visible.</li>
-                </ul>
+                <aside class="categorias">
 
-                <article>
-                    <h3>3. Encabezados HTML (H1 - H6)</h3>
-                    <p>
-                        Los encabezados HTML permiten organizar el contenido
-                        mediante diferentes niveles de jerarquia
-                    </p>
+                    <h3>Categorías HTML</h3>
 
-                    <h4>Ejemplo:</h4>
+                    <nav class="lista-categorias" aria-label="Categorías HTML">
 
-                    <pre><code>
-                        &lt;h1&gt;Mi pagina web&lt;/h1&gt;
-                        &lt;h2&gt;Sobre nosotros&lt;/h2&gt;
-                        &lt;h3&gt;Nuestra historia&lt;/h3&gt;
-                        &lt;h4&gt;Nuestros comienzos&lt;/h4&gt;
-                        &lt;h5&gt;Detalles adicionales&lt;/h5&gt;
-                        &lt;h6&gt;Nota complementaria&lt;/h6&gt;
-                    </code></pre>
+                        <button type="button" data-category="estructura">
+                            Estructura del documento
+                        </button>
 
-                    <ul>
-                        <li>H1: titulo principal.</li>
-                        <li>H2: secciones principales.</li>
-                        <li>H3: subsecciones.</li>
-                        <li>H4, H5 Y H6: niveles mas especificos.</li>
-                    </ul>
+                        <button type="button" data-category="semantica">
+                            Estructura semántica
+                        </button>
 
-                </article>
+                        <button type="button" data-category="texto">
+                            Texto y encabezados
+                        </button>
 
-            </article>
+                        <button type="button" data-category="enlaces">
+                            Enlaces y navegación
+                        </button>
+
+                        <button type="button" data-category="codigo">
+                            Código y contenido
+                        </button>
+
+                        <button type="button" data-category="listas">
+                            Listas
+                        </button>
+
+                        <button type="button" data-category="contenedores">
+                            Contenedores generales
+                        </button>
+
+                    </nav>
+
+                </aside>
+
+                <div class="contenido-explorador">
+
+                    <section class="panel-etiquetas">
+
+                        <h3>Elementos HTML</h3>
+
+                        <p>
+                            Selecciona una categoría para visualizar
+                            sus etiquetas.
+                        </p>
+
+                        <div id="lista-etiquetas" aria-live="polite">
+
+                        </div>
+
+                    </section>
+
+                    <article class="panel-explicacion" aria-live="polite">
+
+                        <h3>Documentación</h3>
+
+                        <p id="mensaje-inicial">
+                            Selecciona una etiqueta para conocer
+                            qué es, para qué sirve y cómo funciona.
+                        </p>
+
+                        <div id="detalle-etiqueta">
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
 
         </section>
 
-        <pre><code>
-            
-        </code></pre>
-
         <section id="css" class="documentacion">
-            <h2>Aprende CSS</h2>
-            <p>Descubre cómo diseñar y organizar una página web.</p>
+
+            <header class="documentacion-header">
+
+                <p class="subtitulo">DISEÑO WEB</p>
+
+                <h2>Aprende CSS</h2>
+
+                <p>
+                    Descubre las propiedades, herramientas y técnicas
+                    para diseñar páginas web.
+                </p>
+
+            </header>
+
+            <div class="explorador">
+
+                <aside class="categorias">
+
+                    <h3>Categorías CSS</h3>
+
+                    <nav class="lista-categorias" aria-label="Categorías CSS">
+
+                        <button type="button" data-category="fundamentos">
+                            Fundamentos
+                        </button>
+
+                        <button type="button" data-category="colores">
+                            Colores y fondos
+                        </button>
+
+                        <button type="button" data-category="modelocaja">
+                            Modelo de caja
+                        </button>
+
+                        <button type="button" data-category="tipografia">
+                            Tipografía
+                        </button>
+
+                        <button type="button" data-category="flexbox">
+                            Flexbox
+                        </button>
+
+                        <button type="button" data-category="grid">
+                            Grid
+                        </button>
+
+                        <button type="button" data-category="responsive">
+                            Responsive Design
+                        </button>
+
+                    </nav>
+
+                </aside>
+
+                <div class="contenido-explorador">
+
+                    <section class="panel-etiquetas">
+
+                        <h3>Propiedades CSS</h3>
+
+                        <p>
+                            Selecciona una categoría para explorar
+                            sus propiedades.
+                        </p>
+
+                        <div id="lista-propiedades" aria-live="polite">
+
+                        </div>
+
+                    </section>
+
+                    <article class="panel-explicacion" aria-live="polite">
+
+                        <h3>Documentación</h3>
+
+                        <p id="mensaje-css">
+                            Selecciona una propiedad para aprender
+                            cómo funciona.
+                        </p>
+
+                        <div id="detalle-propiedad">
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
         <section id="javascript" class="documentacion">
-            <h2>Aprende JavaScript</h2>
-            <p>Aprende a darle funcionalidad e interactividad a tus páginas.</p>
+
+            <header class="documentacion-header">
+
+                <p class="subtitulo">PROGRAMACIÓN WEB</p>
+
+                <h2>Aprende JavaScript</h2>
+
+                <p>
+                    Aprende lógica de programación y descubre
+                    cómo darle funcionalidad a tus páginas web.
+                </p>
+
+            </header>
+
+            <div class="explorador">
+
+                <aside class="categorias">
+
+                    <h3>Categorías JavaScript</h3>
+
+                    <nav class="lista-categorias" aria-label="Categorías JavaScript">
+
+                        <button type="button" data-category="fundamentos-js">Fundamentos</button>
+
+                        <button type="button" data-category="variables">Variables</button>
+
+                        <button type="button" data-category="tipos-datos">Tipos de datos</button>
+
+                        <button type="button" data-category="operadores">Operadores</button>
+
+                        <button type="button" data-category="condicionales">Condicionales</button>
+
+                        <button type="button" data-category="funciones">Funciones</button>
+
+                        <button type="button" data-category="metodos-string">Métodos de String</button>
+
+                        <button type="button" data-category="metodos-arrays">Métodos de Arrays</button>
+
+                        <button type="button" data-category="objetos">Objetos</button>
+
+                        <button type="button" data-category="ciclos">Ciclos</button>
+
+                        <button type="button" data-category="dom">DOM</button>
+
+                        <button type="button" data-category="eventos">Eventos</button>
+
+                    </nav>
+
+                </aside>
+
+                <div class="contenido-explorador">
+
+                    <section class="panel-etiquetas">
+
+                        <h3>Conceptos JavaScript</h3>
+
+                        <p>
+                            Selecciona una categoría para explorar
+                            sus conceptos.
+                        </p>
+
+                        <div id="lista-conceptos" aria-live="polite">
+
+                        </div>
+
+                    </section>
+
+                    <article class="panel-explicacion" aria-live="polite">
+
+                        <h3>Documentación</h3>
+
+                        <p id="mensaje-js">
+                            Selecciona un concepto para conocerlo
+                            en profundidad.
+                        </p>
+
+                        <div id="detalle-concepto">
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
         <section id="herramientas" class="documentacion">
-            <h2>Herramientas</h2>
-            <p>Conoce las herramientas que utilizamos para desarrollar.</p>
+
+            <header class="documentacion-header">
+
+                <p class="subtitulo">ENTORNO DE DESARROLLO</p>
+
+                <h2>Herramientas</h2>
+
+                <p>
+                    Conoce los programas y herramientas
+                    que utilizamos para desarrollar proyectos.
+                </p>
+
+            </header>
+
+            <div class="herramientas-lista">
+
+                <article class="tarjeta">
+
+                    <h3>Visual Studio Code</h3>
+
+                    <p>
+                        Editor de código para escribir y organizar
+                        nuestros proyectos.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <h3>Git</h3>
+
+                    <p>
+                        Sistema de control de versiones para
+                        administrar los cambios de un proyecto.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <h3>GitHub</h3>
+
+                    <p>
+                        Plataforma para alojar, compartir
+                        y colaborar en proyectos.
+                    </p>
+
+                </article>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>Vanilla JS Academy © 2026 </p>
+    <footer class="footer">
+
+        <h3>Vanilla JS Academy</h3>
+        <p>Aprende. Practica. Construye.</p>
+        <p>© 2026 Vanilla JS Academy</p>
+
     </footer>
-    
+
 </body>
 </html>
