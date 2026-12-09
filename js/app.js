@@ -1549,7 +1549,7 @@ const categoriasJS = {
 
     // 7. MÉTODOS DE STRING
 
-    "metodos-string": [
+    "metodos-strings": [
 
         crearConceptoJS(
             "toUpperCase()",
@@ -1723,7 +1723,7 @@ const categoriasJS = {
 
     // 8. MÉTODOS DE ARRAY
 
-    "metodos-array": [
+    "metodos-arrays": [
 
         crearConceptoJS(
             "Array",
